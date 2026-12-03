@@ -1,0 +1,1216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="JUnit Jupiter" tests="114" skipped="0" failures="41" errors="0" time="1.095" hostname="vm" timestamp="2026-12-03T06:24:35">
+<properties>
+<property name="file.encoding" value="UTF-8"/>
+<property name="file.separator" value="/"/>
+<property name="http.nonProxyHosts" value="localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local"/>
+<property name="https.proxyHost" value="127.0.0.1"/>
+<property name="https.proxyPort" value="45151"/>
+<property name="java.class.path" value="junit-platform-console-standalone-1.10.2.jar"/>
+<property name="java.class.version" value="65.0"/>
+<property name="java.home" value="/usr/lib/jvm/java-21-openjdk-amd64"/>
+<property name="java.io.tmpdir" value="/tmp"/>
+<property name="java.library.path" value="/usr/java/packages/lib:/usr/lib/x86_64-linux-gnu/jni:/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/usr/lib/jni:/lib:/usr/lib"/>
+<property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+<property name="java.runtime.version" value="21.0.13.1+2-1-24.04.1-Ubuntu"/>
+<property name="java.specification.name" value="Java Platform API Specification"/>
+<property name="java.specification.vendor" value="Oracle Corporation"/>
+<property name="java.specification.version" value="21"/>
+<property name="java.vendor" value="Ubuntu"/>
+<property name="java.vendor.url" value="https://ubuntu.com/"/>
+<property name="java.vendor.url.bug" value="https://bugs.launchpad.net/ubuntu/+source/openjdk-21"/>
+<property name="java.version" value="21.0.13.1"/>
+<property name="java.version.date" value="2026-11-17"/>
+<property name="java.vm.compressedOopsMode" value="32-bit"/>
+<property name="java.vm.info" value="mixed mode, sharing"/>
+<property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+<property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+<property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+<property name="java.vm.specification.version" value="21"/>
+<property name="java.vm.vendor" value="Ubuntu"/>
+<property name="java.vm.version" value="21.0.13.1+2-1-24.04.1-Ubuntu"/>
+<property name="javax.net.ssl.trustStore" value="/etc/ssl/certs/java/cacerts"/>
+<property name="javax.net.ssl.trustStoreType" value="JKS"/>
+<property name="jdk.debug" value="release"/>
+<property name="jdk.http.auth.proxying.disabledSchemes" value=""/>
+<property name="jdk.http.auth.tunneling.disabledSchemes" value=""/>
+<property name="line.separator" value="
+"/>
+<property name="native.encoding" value="ANSI_X3.4-1968"/>
+<property name="os.arch" value="amd64"/>
+<property name="os.name" value="Linux"/>
+<property name="os.version" value="6.18.44-fc-v1157"/>
+<property name="path.separator" value=":"/>
+<property name="stderr.encoding" value="ANSI_X3.4-1968"/>
+<property name="stdout.encoding" value="ANSI_X3.4-1968"/>
+<property name="sun.arch.data.model" value="64"/>
+<property name="sun.boot.library.path" value="/usr/lib/jvm/java-21-openjdk-amd64/lib"/>
+<property name="sun.cpu.endian" value="little"/>
+<property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+<property name="sun.java.command" value="junit-platform-console-standalone-1.10.2.jar --class-path out:out-tests --scan-class-path --details=tree --reports-dir=results"/>
+<property name="sun.java.launcher" value="SUN_STANDARD"/>
+<property name="sun.jnu.encoding" value="ANSI_X3.4-1968"/>
+<property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+<property name="user.country" value="US"/>
+<property name="user.dir" value="/home/claude/build/pkg/IS1476_Project_Team2/D4"/>
+<property name="user.home" value="/root"/>
+<property name="user.language" value="en"/>
+<property name="user.name" value="root"/>
+<property name="user.timezone" value="Asia/Riyadh"/>
+</properties>
+<testcase name="r5_18()" classname="R1R4R5Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r5_18()]
+display-name: r5_18()
+]]></system-out>
+</testcase>
+<testcase name="r6_07_gradeFMayRepeat()" classname="R2R3R6R7Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r6_07_gradeFMayRepeat()]
+display-name: r6_07_gradeFMayRepeat()
+]]></system-out>
+</testcase>
+<testcase name="r2_05_gradeC()" classname="R2R3R6R7Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r2_05_gradeC()]
+display-name: r2_05_gradeC()
+]]></system-out>
+</testcase>
+<testcase name="aStudentWhoHasPassedThePrerequisiteMayRegister()" classname="RegistrationRulesTest" time="0.019">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:RegistrationRulesTest]/[method:aStudentWhoHasPassedThePrerequisiteMayRegister()]
+display-name: aStudentWhoHasPassedThePrerequisiteMayRegister()
+]]></system-out>
+</testcase>
+<testcase name="r2_11_firstAbsent()" classname="R2R3R6R7Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r2_11_firstAbsent()]
+display-name: r2_11_firstAbsent()
+]]></system-out>
+</testcase>
+<testcase name="r5_14()" classname="R1R4R5Tests" time="0">
+<failure message="R5-14: cross-year term, drop on 2027-01-10 should be accepted - REJECTED R5-DROP-WINDOW: The drop period for Cross-year test term closed on 2027-04-15. ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R5-14: cross-year term, drop on 2027-01-10 should be accepted - REJECTED R5-DROP-WINDOW: The drop period for Cross-year test term closed on 2027-04-15. ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at R1R4R5Tests.r5_14(R1R4R5Tests.java:319)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r5_14()]
+display-name: r5_14()
+]]></system-out>
+</testcase>
+<testcase name="r2_01_noPrerequisites()" classname="R2R3R6R7Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r2_01_noPrerequisites()]
+display-name: r2_01_noPrerequisites()
+]]></system-out>
+</testcase>
+<testcase name="r5_10()" classname="R1R4R5Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r5_10()]
+display-name: r5_10()
+]]></system-out>
+</testcase>
+<testcase name="n1_08_duplicateRefusalSaysWhy()" classname="InterfaceTests" time="0.005">
+<failure message="N1-08 (R7): the message must identify the reason in plain language, but the student sees: &quot;Registration failed.&quot; ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: N1-08 (R7): the message must identify the reason in plain language, but the student sees: "Registration failed." ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at InterfaceTests.refusedWithReason(InterfaceTests.java:135)
+	at InterfaceTests.n1_08_duplicateRefusalSaysWhy(InterfaceTests.java:253)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:InterfaceTests]/[method:n1_08_duplicateRefusalSaysWhy()]
+display-name: n1_08_duplicateRefusalSaysWhy()
+]]></system-out>
+</testcase>
+<testcase name="r4_10()" classname="R1R4R5Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r4_10()]
+display-name: r4_10()
+]]></system-out>
+</testcase>
+<testcase name="r6_01_gradeCIsBlocked()" classname="R2R3R6R7Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r6_01_gradeCIsBlocked()]
+display-name: r6_01_gradeCIsBlocked()
+]]></system-out>
+</testcase>
+<testcase name="r1_11()" classname="R1R4R5Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r1_11()]
+display-name: r1_11()
+]]></system-out>
+</testcase>
+<testcase name="r2_07_notCompleted()" classname="R2R3R6R7Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r2_07_notCompleted()]
+display-name: r2_07_notCompleted()
+]]></system-out>
+</testcase>
+<testcase name="n1_03_fullSectionRefusalSaysWhy()" classname="InterfaceTests" time="0.009">
+<failure message="N1-03 (R3): the message must identify the reason in plain language, but the student sees: &quot;Registration failed.&quot; ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: N1-03 (R3): the message must identify the reason in plain language, but the student sees: "Registration failed." ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at InterfaceTests.refusedWithReason(InterfaceTests.java:135)
+	at InterfaceTests.n1_03_fullSectionRefusalSaysWhy(InterfaceTests.java:218)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:InterfaceTests]/[method:n1_03_fullSectionRefusalSaysWhy()]
+display-name: n1_03_fullSectionRefusalSaysWhy()
+]]></system-out>
+</testcase>
+<testcase name="r5_06()" classname="R1R4R5Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r5_06()]
+display-name: r5_06()
+]]></system-out>
+</testcase>
+<testcase name="r5_02()" classname="R1R4R5Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r5_02()]
+display-name: r5_02()
+]]></system-out>
+</testcase>
+<testcase name="r3_04_emptySection()" classname="R2R3R6R7Tests" time="0.002">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r3_04_emptySection()]
+display-name: r3_04_emptySection()
+]]></system-out>
+</testcase>
+<testcase name="n1_06_dropWindowRefusalSaysWhy()" classname="InterfaceTests" time="0.008">
+<failure message="N1-06 (R5 drop): the message must identify the reason in plain language, but the student sees: &quot;Registration failed.&quot; ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: N1-06 (R5 drop): the message must identify the reason in plain language, but the student sees: "Registration failed." ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at InterfaceTests.refusedWithReason(InterfaceTests.java:135)
+	at InterfaceTests.n1_06_dropWindowRefusalSaysWhy(InterfaceTests.java:240)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:InterfaceTests]/[method:n1_06_dropWindowRefusalSaysWhy()]
+display-name: n1_06_dropWindowRefusalSaysWhy()
+]]></system-out>
+</testcase>
+<testcase name="ord_03_capacityBeforeDuplicate()" classname="R2R3R6R7Tests" time="0.003">
+<failure message="expected: &lt;R3-CAPACITY&gt; but was: &lt;R0-DUPLICATE&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <R3-CAPACITY> but was: <R0-DUPLICATE>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at R2R3R6R7Tests.ord_03_capacityBeforeDuplicate(R2R3R6R7Tests.java:367)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:ord_03_capacityBeforeDuplicate()]
+display-name: ord_03_capacityBeforeDuplicate()
+]]></system-out>
+</testcase>
+<testcase name="r3_06_refusedByTimetableKeepsTheSeat()" classname="R2R3R6R7Tests" time="0">
+<failure message="a refused attempt must not take a seat ==&gt; expected: &lt;1&gt; but was: &lt;0&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: a refused attempt must not take a seat ==> expected: <1> but was: <0>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+	at R2R3R6R7Tests.r3_06_refusedByTimetableKeepsTheSeat(R2R3R6R7Tests.java:200)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r3_06_refusedByTimetableKeepsTheSeat()]
+display-name: r3_06_refusedByTimetableKeepsTheSeat()
+]]></system-out>
+</testcase>
+<testcase name="r6_11_registryRefusesC()" classname="R2R3R6R7Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r6_11_registryRefusesC()]
+display-name: r6_11_registryRefusesC()
+]]></system-out>
+</testcase>
+<testcase name="r1_03()" classname="R1R4R5Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r1_03()]
+display-name: r1_03()
+]]></system-out>
+</testcase>
+<testcase name="r4_07()" classname="R1R4R5Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r4_07()]
+display-name: r4_07()
+]]></system-out>
+</testcase>
+<testcase name="r2_04_gradeDPlus()" classname="R2R3R6R7Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r2_04_gradeDPlus()]
+display-name: r2_04_gradeDPlus()
+]]></system-out>
+</testcase>
+<testcase name="r1_07()" classname="R1R4R5Tests" time="0">
+<failure message="R1-07: GPA 1.50, completed 60, total 12 should be accepted ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R1-07: GPA 1.50, completed 60, total 12 should be accepted ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+	at R1R4R5Tests.r1_07(R1R4R5Tests.java:110)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r1_07()]
+display-name: r1_07()
+]]></system-out>
+</testcase>
+<testcase name="n1_01_creditLimitRefusalSaysWhy()" classname="InterfaceTests" time="0.009">
+<failure message="N1-01 (R1): the message must identify the reason in plain language, but the student sees: &quot;Registration failed.&quot; ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: N1-01 (R1): the message must identify the reason in plain language, but the student sees: "Registration failed." ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at InterfaceTests.refusedWithReason(InterfaceTests.java:135)
+	at InterfaceTests.n1_01_creditLimitRefusalSaysWhy(InterfaceTests.java:205)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:InterfaceTests]/[method:n1_01_creditLimitRefusalSaysWhy()]
+display-name: n1_01_creditLimitRefusalSaysWhy()
+]]></system-out>
+</testcase>
+<testcase name="r3_07_refusedByCreditLimitKeepsTheSeat()" classname="R2R3R6R7Tests" time="0.002">
+<failure message="a refused attempt must not take a seat ==&gt; expected: &lt;1&gt; but was: &lt;0&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: a refused attempt must not take a seat ==> expected: <1> but was: <0>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+	at R2R3R6R7Tests.r3_07_refusedByCreditLimitKeepsTheSeat(R2R3R6R7Tests.java:207)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r3_07_refusedByCreditLimitKeepsTheSeat()]
+display-name: r3_07_refusedByCreditLimitKeepsTheSeat()
+]]></system-out>
+</testcase>
+<testcase name="r2_03_gradeD()" classname="R2R3R6R7Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r2_03_gradeD()]
+display-name: r2_03_gradeD()
+]]></system-out>
+</testcase>
+<testcase name="n1_04_timetableClashRefusalSaysWhy()" classname="InterfaceTests" time="0.014">
+<failure message="N1-04 (R4): the message must identify the reason in plain language, but the student sees: &quot;Registration failed.&quot; ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: N1-04 (R4): the message must identify the reason in plain language, but the student sees: "Registration failed." ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at InterfaceTests.refusedWithReason(InterfaceTests.java:135)
+	at InterfaceTests.n1_04_timetableClashRefusalSaysWhy(InterfaceTests.java:225)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:InterfaceTests]/[method:n1_04_timetableClashRefusalSaysWhy()]
+display-name: n1_04_timetableClashRefusalSaysWhy()
+]]></system-out>
+</testcase>
+<testcase name="r4_03()" classname="R1R4R5Tests" time="0">
+<failure message="R4-03: SUN 09:00-09:50 against SUN 09:50-10:40 should not clash ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R4-03: SUN 09:00-09:50 against SUN 09:50-10:40 should not clash ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+	at R1R4R5Tests.r4_03(R1R4R5Tests.java:157)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r4_03()]
+display-name: r4_03()
+]]></system-out>
+</testcase>
+<testcase name="sr_02_findCourseStillWorksWithTheExactCode()" classname="StaticReviewTests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:StaticReviewTests]/[method:sr_02_findCourseStillWorksWithTheExactCode()]
+display-name: sr_02_findCourseStillWorksWithTheExactCode()
+]]></system-out>
+</testcase>
+<testcase name="ord_01_prerequisiteBeforeRepeat()" classname="R2R3R6R7Tests" time="0">
+<failure message="expected: &lt;R2-PREREQUISITE&gt; but was: &lt;R6-REPEAT&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <R2-PREREQUISITE> but was: <R6-REPEAT>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at R2R3R6R7Tests.ord_01_prerequisiteBeforeRepeat(R2R3R6R7Tests.java:353)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:ord_01_prerequisiteBeforeRepeat()]
+display-name: ord_01_prerequisiteBeforeRepeat()
+]]></system-out>
+</testcase>
+<testcase name="r5_17()" classname="R1R4R5Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r5_17()]
+display-name: r5_17()
+]]></system-out>
+</testcase>
+<testcase name="e2e_03_touchingSectionsAreAcceptedThroughTheInterface()" classname="InterfaceTests" time="0.003">
+<failure message="E2E-03 (R4.2): sections that touch do not clash - 303 error: Registration failed. ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: E2E-03 (R4.2): sections that touch do not clash - 303 error: Registration failed. ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at InterfaceTests.e2e_03_touchingSectionsAreAcceptedThroughTheInterface(InterfaceTests.java:174)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:InterfaceTests]/[method:e2e_03_touchingSectionsAreAcceptedThroughTheInterface()]
+display-name: e2e_03_touchingSectionsAreAcceptedThroughTheInterface()
+]]></system-out>
+</testcase>
+<testcase name="n1_07_repeatRefusalSaysWhy()" classname="InterfaceTests" time="0.007">
+<failure message="N1-07 (R6): the message must identify the reason in plain language, but the student sees: &quot;Registration failed.&quot; ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: N1-07 (R6): the message must identify the reason in plain language, but the student sees: "Registration failed." ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at InterfaceTests.refusedWithReason(InterfaceTests.java:135)
+	at InterfaceTests.n1_07_repeatRefusalSaysWhy(InterfaceTests.java:246)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:InterfaceTests]/[method:n1_07_repeatRefusalSaysWhy()]
+display-name: n1_07_repeatRefusalSaysWhy()
+]]></system-out>
+</testcase>
+<testcase name="r5_13()" classname="R1R4R5Tests" time="0.001">
+<failure message="R5-13: cross-year term, drop on 2026-12-27 should be accepted - REJECTED R5-DROP-WINDOW: The drop period for Cross-year test term closed on 2027-04-15. ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R5-13: cross-year term, drop on 2026-12-27 should be accepted - REJECTED R5-DROP-WINDOW: The drop period for Cross-year test term closed on 2027-04-15. ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at R1R4R5Tests.r5_13(R1R4R5Tests.java:311)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r5_13()]
+display-name: r5_13()
+]]></system-out>
+</testcase>
+<testcase name="r1_09()" classname="R1R4R5Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r1_09()]
+display-name: r1_09()
+]]></system-out>
+</testcase>
+<testcase name="sr_04_n3_theSystemLoadsAndDecidesWithoutAnyNetworkCall()" classname="StaticReviewTests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:StaticReviewTests]/[method:sr_04_n3_theSystemLoadsAndDecidesWithoutAnyNetworkCall()]
+display-name: sr_04_n3_theSystemLoadsAndDecidesWithoutAnyNetworkCall()
+]]></system-out>
+</testcase>
+<testcase name="r3_01_twoSeatsFree()" classname="R2R3R6R7Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r3_01_twoSeatsFree()]
+display-name: r3_01_twoSeatsFree()
+]]></system-out>
+</testcase>
+<testcase name="qr4_02_twentyConcurrentAttemptsAnswerWithinTwoSeconds()" classname="InterfaceTests" time="0.029">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:InterfaceTests]/[method:qr4_02_twentyConcurrentAttemptsAnswerWithinTwoSeconds()]
+display-name: qr4_02_twentyConcurrentAttemptsAnswerWithinTwoSeconds()
+]]></system-out>
+</testcase>
+<testcase name="r1_12()" classname="R1R4R5Tests" time="0">
+<failure message="R1-12: GPA 1.80, completed 120, total 12 should be accepted ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R1-12: GPA 1.80, completed 120, total 12 should be accepted ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+	at R1R4R5Tests.r1_12(R1R4R5Tests.java:135)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r1_12()]
+display-name: r1_12()
+]]></system-out>
+</testcase>
+<testcase name="ord_02_capacityBeforeRepeat()" classname="R2R3R6R7Tests" time="0">
+<failure message="expected: &lt;R3-CAPACITY&gt; but was: &lt;R6-REPEAT&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <R3-CAPACITY> but was: <R6-REPEAT>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at R2R3R6R7Tests.ord_02_capacityBeforeRepeat(R2R3R6R7Tests.java:360)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:ord_02_capacityBeforeRepeat()]
+display-name: ord_02_capacityBeforeRepeat()
+]]></system-out>
+</testcase>
+<testcase name="r2_02_gradeF()" classname="R2R3R6R7Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r2_02_gradeF()]
+display-name: r2_02_gradeF()
+]]></system-out>
+</testcase>
+<testcase name="r6_13_seedStudentWithCPlusCannotRepeatIS1341()" classname="R2R3R6R7Tests" time="0.001">
+<failure message="IS1341 was passed with C+ ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: IS1341 was passed with C+ ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+	at R2R3R6R7Tests.r6_13_seedStudentWithCPlusCannotRepeatIS1341(R2R3R6R7Tests.java:315)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r6_13_seedStudentWithCPlusCannotRepeatIS1341()]
+display-name: r6_13_seedStudentWithCPlusCannotRepeatIS1341()
+]]></system-out>
+</testcase>
+<testcase name="r4_11()" classname="R1R4R5Tests" time="0.001">
+<failure message="R4-11: touching sections must not clash - REJECTED R4-TIME-CONFLICT: Section IS1341-01 (SUN 10:50-11:40, TUE 10:50-11:40, THU 10:50-11:40) clashes with a section already on your schedule. ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R4-11: touching sections must not clash - REJECTED R4-TIME-CONFLICT: Section IS1341-01 (SUN 10:50-11:40, TUE 10:50-11:40, THU 10:50-11:40) clashes with a section already on your schedule. ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at R1R4R5Tests.r4_11(R1R4R5Tests.java:201)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r4_11()]
+display-name: r4_11()
+]]></system-out>
+</testcase>
+<testcase name="r5_09()" classname="R1R4R5Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r5_09()]
+display-name: r5_09()
+]]></system-out>
+</testcase>
+<testcase name="r6_10_registryAcceptsDPlus()" classname="R2R3R6R7Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r6_10_registryAcceptsDPlus()]
+display-name: r6_10_registryAcceptsDPlus()
+]]></system-out>
+</testcase>
+<testcase name="e2e_04_aRefusedAttemptKeepsTheSeatCount()" classname="InterfaceTests" time="0.048">
+<failure message="E2E-04 (R3.3): IS1476-02 should still show 1 of 30 seats available, but shows 0 of 30 ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: E2E-04 (R3.3): IS1476-02 should still show 1 of 30 seats available, but shows 0 of 30 ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at InterfaceTests.e2e_04_aRefusedAttemptKeepsTheSeatCount(InterfaceTests.java:184)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:InterfaceTests]/[method:e2e_04_aRefusedAttemptKeepsTheSeatCount()]
+display-name: e2e_04_aRefusedAttemptKeepsTheSeatCount()
+]]></system-out>
+</testcase>
+<testcase name="r5_05()" classname="R1R4R5Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r5_05()]
+display-name: r5_05()
+]]></system-out>
+</testcase>
+<testcase name="r5_01()" classname="R1R4R5Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r5_01()]
+display-name: r5_01()
+]]></system-out>
+</testcase>
+<testcase name="ord_04_creditLimitBeforePrerequisite()" classname="R2R3R6R7Tests" time="0.001">
+<failure message="expected: &lt;R1-CREDIT-LIMIT&gt; but was: &lt;R2-PREREQUISITE&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <R1-CREDIT-LIMIT> but was: <R2-PREREQUISITE>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at R2R3R6R7Tests.ord_04_creditLimitBeforePrerequisite(R2R3R6R7Tests.java:374)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:ord_04_creditLimitBeforePrerequisite()]
+display-name: ord_04_creditLimitBeforePrerequisite()
+]]></system-out>
+</testcase>
+<testcase name="r2_15_registryAcceptsWhenAllPrerequisitesPassed()" classname="R2R3R6R7Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r2_15_registryAcceptsWhenAllPrerequisitesPassed()]
+display-name: r2_15_registryAcceptsWhenAllPrerequisitesPassed()
+]]></system-out>
+</testcase>
+<testcase name="r4_04()" classname="R1R4R5Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r4_04()]
+display-name: r4_04()
+]]></system-out>
+</testcase>
+<testcase name="r1_04()" classname="R1R4R5Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r1_04()]
+display-name: r1_04()
+]]></system-out>
+</testcase>
+<testcase name="r6_12_gradeCMinusMayRepeat()" classname="R2R3R6R7Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r6_12_gradeCMinusMayRepeat()]
+display-name: r6_12_gradeCMinusMayRepeat()
+]]></system-out>
+</testcase>
+<testcase name="r4_08()" classname="R1R4R5Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r4_08()]
+display-name: r4_08()
+]]></system-out>
+</testcase>
+<testcase name="e2e_05_dropWorksInATermThatCrossesAYear()" classname="InterfaceTests" time="0.007">
+<failure message="E2E-05 (R5.2): 2027-01-02 is inside the drop period - 303 error: Registration failed. ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: E2E-05 (R5.2): 2027-01-02 is inside the drop period - 303 error: Registration failed. ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at InterfaceTests.e2e_05_dropWorksInATermThatCrossesAYear(InterfaceTests.java:195)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:InterfaceTests]/[method:e2e_05_dropWorksInATermThatCrossesAYear()]
+display-name: e2e_05_dropWorksInATermThatCrossesAYear()
+]]></system-out>
+</testcase>
+<testcase name="r1_08()" classname="R1R4R5Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r1_08()]
+display-name: r1_08()
+]]></system-out>
+</testcase>
+<testcase name="r2_08_bothPassed()" classname="R2R3R6R7Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r2_08_bothPassed()]
+display-name: r2_08_bothPassed()
+]]></system-out>
+</testcase>
+<testcase name="r5_16()" classname="R1R4R5Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r5_16()]
+display-name: r5_16()
+]]></system-out>
+</testcase>
+<testcase name="r5_12()" classname="R1R4R5Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r5_12()]
+display-name: r5_12()
+]]></system-out>
+</testcase>
+<testcase name="r6_06_gradeAMinusIsBlocked()" classname="R2R3R6R7Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r6_06_gradeAMinusIsBlocked()]
+display-name: r6_06_gradeAMinusIsBlocked()
+]]></system-out>
+</testcase>
+<testcase name="r6_02_gradeCPlusIsBlocked()" classname="R2R3R6R7Tests" time="0">
+<failure message="expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:31)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:183)
+	at R2R3R6R7Tests.r6_02_gradeCPlusIsBlocked(R2R3R6R7Tests.java:272)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r6_02_gradeCPlusIsBlocked()]
+display-name: r6_02_gradeCPlusIsBlocked()
+]]></system-out>
+</testcase>
+<testcase name="r1_13()" classname="R1R4R5Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r1_13()]
+display-name: r1_13()
+]]></system-out>
+</testcase>
+<testcase name="r2_14_registryRefusesWhenSecondPrerequisiteMissing()" classname="R2R3R6R7Tests" time="0">
+<failure message="S1 has not completed P2, so the add must be refused ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: S1 has not completed P2, so the add must be refused ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+	at R2R3R6R7Tests.r2_14_registryRefusesWhenSecondPrerequisiteMissing(R2R3R6R7Tests.java:134)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r2_14_registryRefusesWhenSecondPrerequisiteMissing()]
+display-name: r2_14_registryRefusesWhenSecondPrerequisiteMissing()
+]]></system-out>
+</testcase>
+<testcase name="sr_03_loaderStoresEveryCourseCodeInUpperCase()" classname="StaticReviewTests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:StaticReviewTests]/[method:sr_03_loaderStoresEveryCourseCodeInUpperCase()]
+display-name: sr_03_loaderStoresEveryCourseCodeInUpperCase()
+]]></system-out>
+</testcase>
+<testcase name="r2_13_thirdAbsent()" classname="R2R3R6R7Tests" time="0">
+<failure message="expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:31)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:231)
+	at R2R3R6R7Tests.r2_13_thirdAbsent(R2R3R6R7Tests.java:126)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r2_13_thirdAbsent()]
+display-name: r2_13_thirdAbsent()
+]]></system-out>
+</testcase>
+<testcase name="r4_12()" classname="R1R4R5Tests" time="0">
+<failure message="R4-12: a refused attempt must not take a seat in IS1330-01 ==&gt; expected: &lt;10&gt; but was: &lt;11&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R4-12: a refused attempt must not take a seat in IS1330-01 ==> expected: <10> but was: <11>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+	at R1R4R5Tests.r4_12(R1R4R5Tests.java:212)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r4_12()]
+display-name: r4_12()
+]]></system-out>
+</testcase>
+<testcase name="n1_05_addWindowRefusalSaysWhy()" classname="InterfaceTests" time="0.004">
+<failure message="N1-05 (R5 add): the message must identify the reason in plain language, but the student sees: &quot;Registration failed.&quot; ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: N1-05 (R5 add): the message must identify the reason in plain language, but the student sees: "Registration failed." ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at InterfaceTests.refusedWithReason(InterfaceTests.java:135)
+	at InterfaceTests.n1_05_addWindowRefusalSaysWhy(InterfaceTests.java:232)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:InterfaceTests]/[method:n1_05_addWindowRefusalSaysWhy()]
+display-name: n1_05_addWindowRefusalSaysWhy()
+]]></system-out>
+</testcase>
+<testcase name="n1_02_prerequisiteRefusalSaysWhy()" classname="InterfaceTests" time="0.005">
+<failure message="N1-02 (R2): the message must identify the reason in plain language, but the student sees: &quot;Registration failed.&quot; ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: N1-02 (R2): the message must identify the reason in plain language, but the student sees: "Registration failed." ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at InterfaceTests.refusedWithReason(InterfaceTests.java:135)
+	at InterfaceTests.n1_02_prerequisiteRefusalSaysWhy(InterfaceTests.java:211)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:InterfaceTests]/[method:n1_02_prerequisiteRefusalSaysWhy()]
+display-name: n1_02_prerequisiteRefusalSaysWhy()
+]]></system-out>
+</testcase>
+<testcase name="e2e_02_exactCreditLimitIsAcceptedThroughTheInterface()" classname="InterfaceTests" time="0.025">
+<failure message="E2E-02 (R1.1): 18 hours is not more than 18 and should be accepted - 303 error: Registration failed. ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: E2E-02 (R1.1): 18 hours is not more than 18 and should be accepted - 303 error: Registration failed. ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at InterfaceTests.e2e_02_exactCreditLimitIsAcceptedThroughTheInterface(InterfaceTests.java:166)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:InterfaceTests]/[method:e2e_02_exactCreditLimitIsAcceptedThroughTheInterface()]
+display-name: e2e_02_exactCreditLimitIsAcceptedThroughTheInterface()
+]]></system-out>
+</testcase>
+<testcase name="qr4_01_hundredAttemptsAnswerWithinTwoSeconds()" classname="InterfaceTests" time="0.093">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:InterfaceTests]/[method:qr4_01_hundredAttemptsAnswerWithinTwoSeconds()]
+display-name: qr4_01_hundredAttemptsAnswerWithinTwoSeconds()
+]]></system-out>
+</testcase>
+<testcase name="r6_04_gradeDMayRepeat()" classname="R2R3R6R7Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r6_04_gradeDMayRepeat()]
+display-name: r6_04_gradeDMayRepeat()
+]]></system-out>
+</testcase>
+<testcase name="r5_08()" classname="R1R4R5Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r5_08()]
+display-name: r5_08()
+]]></system-out>
+</testcase>
+<testcase name="r5_04()" classname="R1R4R5Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r5_04()]
+display-name: r5_04()
+]]></system-out>
+</testcase>
+<testcase name="r6_05_gradeBPlusIsBlocked()" classname="R2R3R6R7Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r6_05_gradeBPlusIsBlocked()]
+display-name: r6_05_gradeBPlusIsBlocked()
+]]></system-out>
+</testcase>
+<testcase name="r1_01()" classname="R1R4R5Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r1_01()]
+display-name: r1_01()
+]]></system-out>
+</testcase>
+<testcase name="r4_05()" classname="R1R4R5Tests" time="0">
+<failure message="R4-05: SUN 09:00-09:50 against SUN 08:10-09:00 should not clash ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R4-05: SUN 09:00-09:50 against SUN 08:10-09:00 should not clash ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+	at R1R4R5Tests.r4_05(R1R4R5Tests.java:167)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r4_05()]
+display-name: r4_05()
+]]></system-out>
+</testcase>
+<testcase name="r7_02_twoSectionsOfTheSameCourse()" classname="R2R3R6R7Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r7_02_twoSectionsOfTheSameCourse()]
+display-name: r7_02_twoSectionsOfTheSameCourse()
+]]></system-out>
+</testcase>
+<testcase name="r1_05()" classname="R1R4R5Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r1_05()]
+display-name: r1_05()
+]]></system-out>
+</testcase>
+<testcase name="r4_09()" classname="R1R4R5Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r4_09()]
+display-name: r4_09()
+]]></system-out>
+</testcase>
+<testcase name="r2_06_gradeA()" classname="R2R3R6R7Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r2_06_gradeA()]
+display-name: r2_06_gradeA()
+]]></system-out>
+</testcase>
+<testcase name="r6_08_noGradeIsNotBlocked()" classname="R2R3R6R7Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r6_08_noGradeIsNotBlocked()]
+display-name: r6_08_noGradeIsNotBlocked()
+]]></system-out>
+</testcase>
+<testcase name="r2_09_secondAbsent()" classname="R2R3R6R7Tests" time="0">
+<failure message="expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:31)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:231)
+	at R2R3R6R7Tests.r2_09_secondAbsent(R2R3R6R7Tests.java:121)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r2_09_secondAbsent()]
+display-name: r2_09_secondAbsent()
+]]></system-out>
+</testcase>
+<testcase name="r2_12_firstFailed()" classname="R2R3R6R7Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r2_12_firstFailed()]
+display-name: r2_12_firstFailed()
+]]></system-out>
+</testcase>
+<testcase name="r4_01()" classname="R1R4R5Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r4_01()]
+display-name: r4_01()
+]]></system-out>
+</testcase>
+<testcase name="r2_10_secondFailed()" classname="R2R3R6R7Tests" time="0">
+<failure message="expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:31)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:231)
+	at R2R3R6R7Tests.r2_10_secondFailed(R2R3R6R7Tests.java:122)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r2_10_secondFailed()]
+display-name: r2_10_secondFailed()
+]]></system-out>
+</testcase>
+<testcase name="r2_16_seedStudentMissingSecondPrerequisiteIS1220()" classname="R2R3R6R7Tests" time="0.001">
+<failure message="440105 has not completed CS1242, so IS1220 must be refused ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 440105 has not completed CS1242, so IS1220 must be refused ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+	at R2R3R6R7Tests.r2_16_seedStudentMissingSecondPrerequisiteIS1220(R2R3R6R7Tests.java:154)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r2_16_seedStudentMissingSecondPrerequisiteIS1220()]
+display-name: r2_16_seedStudentMissingSecondPrerequisiteIS1220()
+]]></system-out>
+</testcase>
+<testcase name="qr3_02_seatCountsMatchTheSchedulesAfterFiftyAttempts()" classname="InterfaceTests" time="0.062">
+<failure message="QR3-02: seat count differs from the schedules in 2 section(s): [IS1476-02 (expected 29, found 30), IS1474-01 (expected 18, found 20)] ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: QR3-02: seat count differs from the schedules in 2 section(s): [IS1476-02 (expected 29, found 30), IS1474-01 (expected 18, found 20)] ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at InterfaceTests.qr3_02_seatCountsMatchTheSchedulesAfterFiftyAttempts(InterfaceTests.java:301)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:InterfaceTests]/[method:qr3_02_seatCountsMatchTheSchedulesAfterFiftyAttempts()]
+display-name: qr3_02_seatCountsMatchTheSchedulesAfterFiftyAttempts()
+]]></system-out>
+</testcase>
+<testcase name="r3_08_lastSeatThroughTheInterface()" classname="R2R3R6R7Tests" time="0.456">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r3_08_lastSeatThroughTheInterface()]
+display-name: r3_08_lastSeatThroughTheInterface()
+]]></system-out>
+</testcase>
+<testcase name="r3_05_lastSeatDropAndReuse()" classname="R2R3R6R7Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r3_05_lastSeatDropAndReuse()]
+display-name: r3_05_lastSeatDropAndReuse()
+]]></system-out>
+</testcase>
+<testcase name="r3_02_lastSeat()" classname="R2R3R6R7Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r3_02_lastSeat()]
+display-name: r3_02_lastSeat()
+]]></system-out>
+</testcase>
+<testcase name="r5_19()" classname="R1R4R5Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r5_19()]
+display-name: r5_19()
+]]></system-out>
+</testcase>
+<testcase name="qr3_01_fiftyAttemptsEndWithoutAServerError()" classname="InterfaceTests" time="0.069">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:InterfaceTests]/[method:qr3_01_fiftyAttemptsEndWithoutAServerError()]
+display-name: qr3_01_fiftyAttemptsEndWithoutAServerError()
+]]></system-out>
+</testcase>
+<testcase name="r5_15()" classname="R1R4R5Tests" time="0">
+<failure message="R5-15: cross-year term, drop on 2027-04-15 should be accepted - REJECTED R5-DROP-WINDOW: The drop period for Cross-year test term closed on 2027-04-15. ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R5-15: cross-year term, drop on 2027-04-15 should be accepted - REJECTED R5-DROP-WINDOW: The drop period for Cross-year test term closed on 2027-04-15. ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at R1R4R5Tests.r5_15(R1R4R5Tests.java:327)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r5_15()]
+display-name: r5_15()
+]]></system-out>
+</testcase>
+<testcase name="aStudentWhoHasNotTakenThePrerequisiteIsRefused()" classname="RegistrationRulesTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:RegistrationRulesTest]/[method:aStudentWhoHasNotTakenThePrerequisiteIsRefused()]
+display-name: aStudentWhoHasNotTakenThePrerequisiteIsRefused()
+]]></system-out>
+</testcase>
+<testcase name="r5_11()" classname="R1R4R5Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r5_11()]
+display-name: r5_11()
+]]></system-out>
+</testcase>
+<testcase name="sr_01_findCourseIgnoresLetterCaseAsItsCommentPromises()" classname="StaticReviewTests" time="0">
+<failure message="SR-01: the method comment says codes are not case sensitive, so 'is1476' should find IS1476 ==&gt; expected: not &lt;null&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: SR-01: the method comment says codes are not case sensitive, so 'is1476' should find IS1476 ==> expected: not <null>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:152)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertNotNull.failNull(AssertNotNull.java:49)
+	at org.junit.jupiter.api.AssertNotNull.assertNotNull(AssertNotNull.java:35)
+	at org.junit.jupiter.api.Assertions.assertNotNull(Assertions.java:312)
+	at StaticReviewTests.sr_01_findCourseIgnoresLetterCaseAsItsCommentPromises(StaticReviewTests.java:35)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:StaticReviewTests]/[method:sr_01_findCourseIgnoresLetterCaseAsItsCommentPromises()]
+display-name: sr_01_findCourseIgnoresLetterCaseAsItsCommentPromises()
+]]></system-out>
+</testcase>
+<testcase name="r6_03_gradeDPlusMayRepeat()" classname="R2R3R6R7Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r6_03_gradeDPlusMayRepeat()]
+display-name: r6_03_gradeDPlusMayRepeat()
+]]></system-out>
+</testcase>
+<testcase name="r6_09_registryRefusesCPlus()" classname="R2R3R6R7Tests" time="0">
+<failure message="C+ is better than C, so the repeat must be refused ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: C+ is better than C, so the repeat must be refused ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+	at R2R3R6R7Tests.r6_09_registryRefusesCPlus(R2R3R6R7Tests.java:288)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r6_09_registryRefusesCPlus()]
+display-name: r6_09_registryRefusesCPlus()
+]]></system-out>
+</testcase>
+<testcase name="r4_13()" classname="R1R4R5Tests" time="0.001">
+<failure message="R4-13: a refused attempt must not take a seat in IS1478-02 ==&gt; expected: &lt;2&gt; but was: &lt;3&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R4-13: a refused attempt must not take a seat in IS1478-02 ==> expected: <2> but was: <3>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+	at R1R4R5Tests.r4_13(R1R4R5Tests.java:224)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r4_13()]
+display-name: r4_13()
+]]></system-out>
+</testcase>
+<testcase name="r1_10()" classname="R1R4R5Tests" time="0">
+<failure message="R1-10: GPA 3.00, completed 113, total 21 should be accepted ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R1-10: GPA 3.00, completed 113, total 21 should be accepted ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+	at R1R4R5Tests.r1_10(R1R4R5Tests.java:125)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r1_10()]
+display-name: r1_10()
+]]></system-out>
+</testcase>
+<testcase name="r7_03_differentCourseIsAllowed()" classname="R2R3R6R7Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r7_03_differentCourseIsAllowed()]
+display-name: r7_03_differentCourseIsAllowed()
+]]></system-out>
+</testcase>
+<testcase name="r2_17_seedStudentMissingTwoPrerequisitesIS1480()" classname="R2R3R6R7Tests" time="0.001">
+<failure message="440105 has not completed IS1290 and IS1337, so IS1480 must be refused ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 440105 has not completed IS1290 and IS1337, so IS1480 must be refused ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+	at R2R3R6R7Tests.r2_17_seedStudentMissingTwoPrerequisitesIS1480(R2R3R6R7Tests.java:163)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r2_17_seedStudentMissingTwoPrerequisitesIS1480()]
+display-name: r2_17_seedStudentMissingTwoPrerequisitesIS1480()
+]]></system-out>
+</testcase>
+<testcase name="r5_07()" classname="R1R4R5Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r5_07()]
+display-name: r5_07()
+]]></system-out>
+</testcase>
+<testcase name="r5_03()" classname="R1R4R5Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r5_03()]
+display-name: r5_03()
+]]></system-out>
+</testcase>
+<testcase name="sectionsOnDifferentDaysDoNotClash()" classname="RegistrationRulesTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:RegistrationRulesTest]/[method:sectionsOnDifferentDaysDoNotClash()]
+display-name: sectionsOnDifferentDaysDoNotClash()
+]]></system-out>
+</testcase>
+<testcase name="r3_03_fullSection()" classname="R2R3R6R7Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r3_03_fullSection()]
+display-name: r3_03_fullSection()
+]]></system-out>
+</testcase>
+<testcase name="r1_02()" classname="R1R4R5Tests" time="0">
+<failure message="R1-02: GPA 3.00, completed 60, total 18 should be accepted ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R1-02: GPA 3.00, completed 60, total 18 should be accepted ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+	at R1R4R5Tests.r1_02(R1R4R5Tests.java:85)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r1_02()]
+display-name: r1_02()
+]]></system-out>
+</testcase>
+<testcase name="r4_06()" classname="R1R4R5Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r4_06()]
+display-name: r4_06()
+]]></system-out>
+</testcase>
+<testcase name="r1_06()" classname="R1R4R5Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r1_06()]
+display-name: r1_06()
+]]></system-out>
+</testcase>
+<testcase name="r7_01_sameSectionTwice()" classname="R2R3R6R7Tests" time="0.006">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r7_01_sameSectionTwice()]
+display-name: r7_01_sameSectionTwice()
+]]></system-out>
+</testcase>
+<testcase name="r4_02()" classname="R1R4R5Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r4_02()]
+display-name: r4_02()
+]]></system-out>
+</testcase>
+<testcase name="e2e_01_registerAndDropThroughTheInterface()" classname="InterfaceTests" time="0.093">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:InterfaceTests]/[method:e2e_01_registerAndDropThroughTheInterface()]
+display-name: e2e_01_registerAndDropThroughTheInterface()
+]]></system-out>
+</testcase>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]
+display-name: JUnit Jupiter
+]]></system-out>
+</testsuite>
