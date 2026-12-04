@@ -16,8 +16,8 @@ Needs JDK 17 or later. The JUnit console jar (`junit-platform-console-standalone
 The script compiles `src/` into `out/`, compiles `tests/` into `out-tests/`, runs every test and writes
 JUnit XML reports to `results/`. A full run takes about 5 seconds.
 
-Expected result on the supplied build: **114 tests, 73 passed, 41 failed**. The 41 failures are the
-product defects in D5 (DEF-01 to DEF-09), not test errors. When the application is fixed, the same
+Expected result on the supplied build: **114 tests, 72 passed, 42 failed**. The 42 failures are the
+product defects in D5 (DEF-01 to DEF-10), not test errors. When the application is fixed, the same
 command should report 114 passed (R5-19 only records behaviour and always passes).
 
 ## What is in tests/
@@ -26,7 +26,8 @@ command should report 114 passed (R5-19 only records behaviour and always passes
 |---|---|---|
 | R1R4R5Tests.java | R1-01..13, R4-01..13, R5-01..19 | credit limits, timetable clashes, add/drop windows incl. a cross-year term |
 | R2R3R6R7Tests.java | R2-01..17, R3-01..08, R6-01..13, R7-01..03, ORD-01..04 | prerequisites, capacity, repeats, duplicates, Section 5 rule order |
-| InterfaceTests.java | E2E-01..05, N1-01..08, QR3-01..02, QR4-01..02 | real HTTP requests to the web interface; messages (N1); reliability; response time (N2) |
+| InterfaceTests.java | E2E-01..05, N1-01..08, QR3-01..02, QR4-01 | real HTTP requests to the web interface; messages (N1); reliability; response time for one user (N2, client ruling 7.2) |
+| DataLossTests.java | DL-01 | registrations must survive a restart (client ruling 10; DEF-10) |
 | StaticReviewTests.java | SR-01..04 | defect found by code review (DEF-09); N3 offline check |
 | RegistrationRulesTest.java | ST-01..03 | the three starter cases supplied with the build |
 

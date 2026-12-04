@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="JUnit Vintage" tests="0" skipped="0" failures="0" errors="0" time="0" hostname="vm" timestamp="2026-12-03T06:24:35">
+<testsuite name="JUnit Vintage" tests="0" skipped="0" failures="0" errors="0" time="0.001" hostname="vm" timestamp="2026-12-04T04:40:21">
 <properties>
 <property name="file.encoding" value="UTF-8"/>
 <property name="file.separator" value="/"/>
 <property name="http.nonProxyHosts" value="localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local"/>
 <property name="https.proxyHost" value="127.0.0.1"/>
-<property name="https.proxyPort" value="45151"/>
+<property name="https.proxyPort" value="35639"/>
 <property name="java.class.path" value="junit-platform-console-standalone-1.10.2.jar"/>
 <property name="java.class.version" value="65.0"/>
 <property name="java.home" value="/usr/lib/jvm/java-21-openjdk-amd64"/>
@@ -39,7 +39,7 @@
 <property name="native.encoding" value="ANSI_X3.4-1968"/>
 <property name="os.arch" value="amd64"/>
 <property name="os.name" value="Linux"/>
-<property name="os.version" value="6.18.44-fc-v1157"/>
+<property name="os.version" value="6.18.44-fc-v1252"/>
 <property name="path.separator" value=":"/>
 <property name="stderr.encoding" value="ANSI_X3.4-1968"/>
 <property name="stdout.encoding" value="ANSI_X3.4-1968"/>
@@ -52,7 +52,7 @@
 <property name="sun.jnu.encoding" value="ANSI_X3.4-1968"/>
 <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
 <property name="user.country" value="US"/>
-<property name="user.dir" value="/home/claude/build/pkg/IS1476_Project_Team2/D4"/>
+<property name="user.dir" value="/home/claude/build/D4"/>
 <property name="user.home" value="/root"/>
 <property name="user.language" value="en"/>
 <property name="user.name" value="root"/>

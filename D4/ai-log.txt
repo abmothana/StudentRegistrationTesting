@@ -1,0 +1,149 @@
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=45151 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
+Picked up _JAVA_OPTIONS: -XX:+UnlockDiagnosticVMOptions -XX:DisableIntrinsic=_base64_encodeBlock,_base64_decodeBlock
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=45151 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
+Picked up _JAVA_OPTIONS: -XX:+UnlockDiagnosticVMOptions -XX:DisableIntrinsic=_base64_encodeBlock,_base64_decodeBlock
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=45151 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
+Picked up _JAVA_OPTIONS: -XX:+UnlockDiagnosticVMOptions -XX:DisableIntrinsic=_base64_encodeBlock,_base64_decodeBlock
+
+Thanks for using JUnit! Support its development at https://junit.org/sponsoring
+
+[36m?[0m
+[36m??[0m [36mJUnit Jupiter[0m [32m?[0m
+[36m?  ??[0m [36mR1 - credit-hour ceiling[0m [32m?[0m
+[36m?     ??[0m [36mR1.3 - graduating ceiling of 21 credit hours[0m [32m?[0m
+[36m?     ?  ??[0m [34mASSUMPTION: a graduating student on academic warning is still capped at 12[0m [32m?[0m
+[36m?     ?  ??[0m [31mexactly 21 credit hours is allowed when graduating (boundary)[0m [31m?[0m [31m18 + 3 = 21 is not MORE than 21, so it must be allowed ==> expected: <false> but was: <true>[0m
+[36m?     ?  ??[0m [31mend to end: graduating student can register all 21 remaining hours[0m [31m?[0m [31mR1.3 says a graduating student can finish in one term ==> expected: <false> but was: <true>[0m
+[36m?     ?  ??[0m [34ma graduating student in good standing gets 21[0m [32m?[0m
+[36m?     ?  ??[0m [34m112 completed (22 remaining) is NOT graduating (boundary - 1)[0m [32m?[0m
+[36m?     ?  ??[0m [34ma student one credit short of graduating status gets 18[0m [32m?[0m
+[36m?     ?  ??[0m [34m22 credit hours is rejected when graduating (boundary + 1)[0m [32m?[0m
+[36m?     ?  ??[0m [34m113 completed (21 remaining) is graduating (boundary)[0m [32m?[0m
+[36m?     ?  ??[0m [34m120 completed (14 remaining) is graduating[0m [32m?[0m
+[36m?     ?  ??[0m [34m60 completed (74 remaining) is not graduating[0m [32m?[0m
+[36m?     ??[0m [36mR1.2 - academic warning (GPA < 2.00) ceiling of 12 credit hours[0m [32m?[0m
+[36m?     ?  ??[0m [31mexactly 12 credit hours is allowed on warning (boundary)[0m [31m?[0m [31m9 + 3 = 12 is not MORE than 12, so it must be allowed ==> expected: <false> but was: <true>[0m
+[36m?     ?  ??[0m [34mGPA exactly 2.00 is NOT on warning (boundary)[0m [32m?[0m
+[36m?     ?  ??[0m [34mGPA 2.01 is not on warning (just above boundary)[0m [32m?[0m
+[36m?     ?  ??[0m [34ma student on warning gets 12[0m [32m?[0m
+[36m?     ?  ??[0m [34mend to end: student on warning cannot take a normal 15-hour load[0m [32m?[0m
+[36m?     ?  ??[0m [34m13 credit hours is rejected on warning (boundary + 1)[0m [32m?[0m
+[36m?     ?  ??[0m [34ma student with GPA exactly 2.00 gets 18, not 12[0m [32m?[0m
+[36m?     ?  ??[0m [34mGPA 0.00 is on warning (extreme)[0m [32m?[0m
+[36m?     ?  ??[0m [34mGPA 1.99 is on warning (just below boundary)[0m [32m?[0m
+[36m?     ??[0m [36mR1.1 - standard ceiling of 18 credit hours[0m [32m?[0m
+[36m?     ?  ??[0m [31mend to end: standard student registering up to 18 is allowed[0m [31m?[0m [31mexpected: <false> but was: <true>[0m
+[36m?     ?  ??[0m [34mend to end: standard student registering 19 is rejected[0m [32m?[0m
+[36m?     ?  ??[0m [31mexactly 18 credit hours is allowed (boundary)[0m [31m?[0m [31m15 + 3 = 18 is not MORE than 18, so it must be allowed ==> expected: <false> but was: <true>[0m
+[36m?     ?  ??[0m [34m17 credit hours is within the limit[0m [32m?[0m
+[36m?     ?  ??[0m [31mexactly 18 credit hours added in one go is allowed (boundary)[0m [31m?[0m [31mexpected: <false> but was: <true>[0m
+[36m?     ?  ??[0m [34ma student in good standing who is not graduating gets 18[0m [32m?[0m
+[36m?     ?  ??[0m [34m19 credit hours exceeds the limit (boundary + 1)[0m [32m?[0m
+[36m?     ?  ??[0m [34ma new student (0 credits completed) gets 18[0m [32m?[0m
+[36m?     ?  ??[0m [34mwell over 18 credit hours exceeds the limit[0m [32m?[0m
+[36m?     ??[0m [36mR1.4 - the degree requires 134 credit hours[0m [32m?[0m
+[36m?        ??[0m [34mdegree total is 134[0m [32m?[0m
+[36m?        ??[0m [34mremaining credits = 134 - completed[0m [32m?[0m
+[36m??[0m [36mJUnit Vintage[0m [32m?[0m
+[36m??[0m [36mJUnit Platform Suite[0m [32m?[0m
+
+Failures (6):
+  JUnit Jupiter:R1 - credit-hour ceiling:R1.3 - graduating ceiling of 21 credit hours:exactly 21 credit hours is allowed when graduating (boundary)
+    MethodSource [className = 'registration.RegistrationRulesR1Test$Graduating', methodName = 'exactly21Allowed', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: 18 + 3 = 21 is not MORE than 21, so it must be allowed ==> expected: <false> but was: <true>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+       org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+       registration.RegistrationRulesR1Test$Graduating.exactly21Allowed(RegistrationRulesR1Test.java:244)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+  JUnit Jupiter:R1 - credit-hour ceiling:R1.3 - graduating ceiling of 21 credit hours:end to end: graduating student can register all 21 remaining hours
+    MethodSource [className = 'registration.RegistrationRulesR1Test$Graduating', methodName = 'endToEndGraduatingCanFinish', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: R1.3 says a graduating student can finish in one term ==> expected: <false> but was: <true>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+       org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+       registration.RegistrationRulesR1Test$Graduating.endToEndGraduatingCanFinish(RegistrationRulesR1Test.java:259)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+  JUnit Jupiter:R1 - credit-hour ceiling:R1.2 - academic warning (GPA < 2.00) ceiling of 12 credit hours:exactly 12 credit hours is allowed on warning (boundary)
+    MethodSource [className = 'registration.RegistrationRulesR1Test$AcademicWarning', methodName = 'exactly12Allowed', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: 9 + 3 = 12 is not MORE than 12, so it must be allowed ==> expected: <false> but was: <true>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+       org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+       registration.RegistrationRulesR1Test$AcademicWarning.exactly12Allowed(RegistrationRulesR1Test.java:179)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+  JUnit Jupiter:R1 - credit-hour ceiling:R1.1 - standard ceiling of 18 credit hours:end to end: standard student registering up to 18 is allowed
+    MethodSource [className = 'registration.RegistrationRulesR1Test$StandardCeiling', methodName = 'endToEndStandardAt18', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:31)
+       org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:231)
+       registration.RegistrationRulesR1Test$StandardCeiling.endToEndStandardAt18(RegistrationRulesR1Test.java:123)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       [...]
+  JUnit Jupiter:R1 - credit-hour ceiling:R1.1 - standard ceiling of 18 credit hours:exactly 18 credit hours is allowed (boundary)
+    MethodSource [className = 'registration.RegistrationRulesR1Test$StandardCeiling', methodName = 'exactly18Allowed', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: 15 + 3 = 18 is not MORE than 18, so it must be allowed ==> expected: <false> but was: <true>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+       org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+       registration.RegistrationRulesR1Test$StandardCeiling.exactly18Allowed(RegistrationRulesR1Test.java:97)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+  JUnit Jupiter:R1 - credit-hour ceiling:R1.1 - standard ceiling of 18 credit hours:exactly 18 credit hours added in one go is allowed (boundary)
+    MethodSource [className = 'registration.RegistrationRulesR1Test$StandardCeiling', methodName = 'exactly18FromEmptyScheduleAllowed', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:31)
+       org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:231)
+       registration.RegistrationRulesR1Test$StandardCeiling.exactly18FromEmptyScheduleAllowed(RegistrationRulesR1Test.java:104)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       [...]
+
+Test run finished after 175 ms
+[         8 containers found      ]
+[         0 containers skipped    ]
+[         8 containers started    ]
+[         0 containers aborted    ]
+[         8 containers successful ]
+[         0 containers failed     ]
+[        30 tests found           ]
+[         0 tests skipped         ]
+[        30 tests started         ]
+[         0 tests aborted         ]
+[        24 tests successful      ]
+[         6 tests failed          ]
+
+
+WARNING: Delegated to the 'execute' command.
+         This behaviour has been deprecated and will be removed in a future release.
+         Please use the 'execute' command directly.

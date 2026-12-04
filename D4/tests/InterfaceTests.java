@@ -324,25 +324,4 @@ public class InterfaceTests {
         System.out.println("QR4-01: 100 attempts, 95th percentile " + p95 + " ms, maximum " + max + " ms");
         assertTrue(max < 2000, "QR4-01: the slowest of 100 attempts took " + max + " ms");
     }
-
-    @Test
-    void qr4_02_twentyConcurrentAttemptsAnswerWithinTwoSeconds() throws Exception {
-        Site s = site();
-        List<String> students = new ArrayList<>(s.registry.students.keySet());
-        List<String> sections = new ArrayList<>(s.registry.sections.keySet());
-        ExecutorService pool = Executors.newFixedThreadPool(20);
-        List<Future<Long>> results = new ArrayList<>();
-        for (int i = 0; i < 20; i++) {
-            final String student = students.get(i % students.size());
-            final String section = sections.get(i % sections.size());
-            results.add(pool.submit(() -> millis(() -> add(s, student, section))));
-        }
-        long max = 0;
-        for (Future<Long> result : results) {
-            max = Math.max(max, result.get());
-        }
-        pool.shutdown();
-        System.out.println("QR4-02: 20 concurrent attempts, maximum " + max + " ms");
-        assertTrue(max < 2000, "QR4-02: the slowest of 20 concurrent attempts took " + max + " ms");
-    }
 }

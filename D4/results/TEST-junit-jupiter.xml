@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="JUnit Jupiter" tests="114" skipped="0" failures="41" errors="0" time="1.095" hostname="vm" timestamp="2026-12-03T06:24:35">
+<testsuite name="JUnit Jupiter" tests="114" skipped="0" failures="42" errors="0" time="1.725" hostname="vm" timestamp="2026-12-04T04:40:21">
 <properties>
 <property name="file.encoding" value="UTF-8"/>
 <property name="file.separator" value="/"/>
 <property name="http.nonProxyHosts" value="localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local"/>
 <property name="https.proxyHost" value="127.0.0.1"/>
-<property name="https.proxyPort" value="45151"/>
+<property name="https.proxyPort" value="35639"/>
 <property name="java.class.path" value="junit-platform-console-standalone-1.10.2.jar"/>
 <property name="java.class.version" value="65.0"/>
 <property name="java.home" value="/usr/lib/jvm/java-21-openjdk-amd64"/>
@@ -39,7 +39,7 @@
 <property name="native.encoding" value="ANSI_X3.4-1968"/>
 <property name="os.arch" value="amd64"/>
 <property name="os.name" value="Linux"/>
-<property name="os.version" value="6.18.44-fc-v1157"/>
+<property name="os.version" value="6.18.44-fc-v1252"/>
 <property name="path.separator" value=":"/>
 <property name="stderr.encoding" value="ANSI_X3.4-1968"/>
 <property name="stdout.encoding" value="ANSI_X3.4-1968"/>
@@ -52,13 +52,13 @@
 <property name="sun.jnu.encoding" value="ANSI_X3.4-1968"/>
 <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
 <property name="user.country" value="US"/>
-<property name="user.dir" value="/home/claude/build/pkg/IS1476_Project_Team2/D4"/>
+<property name="user.dir" value="/home/claude/build/D4"/>
 <property name="user.home" value="/root"/>
 <property name="user.language" value="en"/>
 <property name="user.name" value="root"/>
 <property name="user.timezone" value="Asia/Riyadh"/>
 </properties>
-<testcase name="r5_18()" classname="R1R4R5Tests" time="0">
+<testcase name="r5_18()" classname="R1R4R5Tests" time="0.004">
 <system-out><![CDATA[
 unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r5_18()]
 display-name: r5_18()
@@ -76,7 +76,7 @@ unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r2_05_gradeC()]
 display-name: r2_05_gradeC()
 ]]></system-out>
 </testcase>
-<testcase name="aStudentWhoHasPassedThePrerequisiteMayRegister()" classname="RegistrationRulesTest" time="0.019">
+<testcase name="aStudentWhoHasPassedThePrerequisiteMayRegister()" classname="RegistrationRulesTest" time="0.012">
 <system-out><![CDATA[
 unique-id: [engine:junit-jupiter]/[class:RegistrationRulesTest]/[method:aStudentWhoHasPassedThePrerequisiteMayRegister()]
 display-name: aStudentWhoHasPassedThePrerequisiteMayRegister()
@@ -88,7 +88,7 @@ unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r2_11_firstAbsen
 display-name: r2_11_firstAbsent()
 ]]></system-out>
 </testcase>
-<testcase name="r5_14()" classname="R1R4R5Tests" time="0">
+<testcase name="r5_14()" classname="R1R4R5Tests" time="0.001">
 <failure message="R5-14: cross-year term, drop on 2027-01-10 should be accepted - REJECTED R5-DROP-WINDOW: The drop period for Cross-year test term closed on 2027-04-15. ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R5-14: cross-year term, drop on 2027-01-10 should be accepted - REJECTED R5-DROP-WINDOW: The drop period for Cross-year test term closed on 2027-04-15. ==> expected: <true> but was: <false>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -117,7 +117,7 @@ unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r5_10()]
 display-name: r5_10()
 ]]></system-out>
 </testcase>
-<testcase name="n1_08_duplicateRefusalSaysWhy()" classname="InterfaceTests" time="0.005">
+<testcase name="n1_08_duplicateRefusalSaysWhy()" classname="InterfaceTests" time="0.006">
 <failure message="N1-08 (R7): the message must identify the reason in plain language, but the student sees: &quot;Registration failed.&quot; ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: N1-08 (R7): the message must identify the reason in plain language, but the student sees: "Registration failed." ==> expected: <true> but was: <false>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -159,7 +159,7 @@ unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r2_07_notComplet
 display-name: r2_07_notCompleted()
 ]]></system-out>
 </testcase>
-<testcase name="n1_03_fullSectionRefusalSaysWhy()" classname="InterfaceTests" time="0.009">
+<testcase name="n1_03_fullSectionRefusalSaysWhy()" classname="InterfaceTests" time="0.004">
 <failure message="N1-03 (R3): the message must identify the reason in plain language, but the student sees: &quot;Registration failed.&quot; ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: N1-03 (R3): the message must identify the reason in plain language, but the student sees: "Registration failed." ==> expected: <true> but was: <false>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -189,13 +189,13 @@ unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r5_02()]
 display-name: r5_02()
 ]]></system-out>
 </testcase>
-<testcase name="r3_04_emptySection()" classname="R2R3R6R7Tests" time="0.002">
+<testcase name="r3_04_emptySection()" classname="R2R3R6R7Tests" time="0.001">
 <system-out><![CDATA[
 unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r3_04_emptySection()]
 display-name: r3_04_emptySection()
 ]]></system-out>
 </testcase>
-<testcase name="n1_06_dropWindowRefusalSaysWhy()" classname="InterfaceTests" time="0.008">
+<testcase name="n1_06_dropWindowRefusalSaysWhy()" classname="InterfaceTests" time="0.006">
 <failure message="N1-06 (R5 drop): the message must identify the reason in plain language, but the student sees: &quot;Registration failed.&quot; ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: N1-06 (R5 drop): the message must identify the reason in plain language, but the student sees: "Registration failed." ==> expected: <true> but was: <false>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -213,7 +213,7 @@ unique-id: [engine:junit-jupiter]/[class:InterfaceTests]/[method:n1_06_dropWindo
 display-name: n1_06_dropWindowRefusalSaysWhy()
 ]]></system-out>
 </testcase>
-<testcase name="ord_03_capacityBeforeDuplicate()" classname="R2R3R6R7Tests" time="0.003">
+<testcase name="ord_03_capacityBeforeDuplicate()" classname="R2R3R6R7Tests" time="0.008">
 <failure message="expected: &lt;R3-CAPACITY&gt; but was: &lt;R0-DUPLICATE&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <R3-CAPACITY> but was: <R0-DUPLICATE>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -272,7 +272,7 @@ unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r2_04_gradeDPlus
 display-name: r2_04_gradeDPlus()
 ]]></system-out>
 </testcase>
-<testcase name="r1_07()" classname="R1R4R5Tests" time="0">
+<testcase name="r1_07()" classname="R1R4R5Tests" time="0.002">
 <failure message="R1-07: GPA 1.50, completed 60, total 12 should be accepted ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R1-07: GPA 1.50, completed 60, total 12 should be accepted ==> expected: <false> but was: <true>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -289,7 +289,7 @@ unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r1_07()]
 display-name: r1_07()
 ]]></system-out>
 </testcase>
-<testcase name="n1_01_creditLimitRefusalSaysWhy()" classname="InterfaceTests" time="0.009">
+<testcase name="n1_01_creditLimitRefusalSaysWhy()" classname="InterfaceTests" time="0.007">
 <failure message="N1-01 (R1): the message must identify the reason in plain language, but the student sees: &quot;Registration failed.&quot; ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: N1-01 (R1): the message must identify the reason in plain language, but the student sees: "Registration failed." ==> expected: <true> but was: <false>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -330,7 +330,7 @@ unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r2_03_gradeD()]
 display-name: r2_03_gradeD()
 ]]></system-out>
 </testcase>
-<testcase name="n1_04_timetableClashRefusalSaysWhy()" classname="InterfaceTests" time="0.014">
+<testcase name="n1_04_timetableClashRefusalSaysWhy()" classname="InterfaceTests" time="0.016">
 <failure message="N1-04 (R4): the message must identify the reason in plain language, but the student sees: &quot;Registration failed.&quot; ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: N1-04 (R4): the message must identify the reason in plain language, but the student sees: "Registration failed." ==> expected: <true> but was: <false>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -395,7 +395,7 @@ unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r5_17()]
 display-name: r5_17()
 ]]></system-out>
 </testcase>
-<testcase name="e2e_03_touchingSectionsAreAcceptedThroughTheInterface()" classname="InterfaceTests" time="0.003">
+<testcase name="e2e_03_touchingSectionsAreAcceptedThroughTheInterface()" classname="InterfaceTests" time="0.004">
 <failure message="E2E-03 (R4.2): sections that touch do not clash - 303 error: Registration failed. ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: E2E-03 (R4.2): sections that touch do not clash - 303 error: Registration failed. ==> expected: <true> but was: <false>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -465,12 +465,6 @@ unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r3_01_twoSeatsFr
 display-name: r3_01_twoSeatsFree()
 ]]></system-out>
 </testcase>
-<testcase name="qr4_02_twentyConcurrentAttemptsAnswerWithinTwoSeconds()" classname="InterfaceTests" time="0.029">
-<system-out><![CDATA[
-unique-id: [engine:junit-jupiter]/[class:InterfaceTests]/[method:qr4_02_twentyConcurrentAttemptsAnswerWithinTwoSeconds()]
-display-name: qr4_02_twentyConcurrentAttemptsAnswerWithinTwoSeconds()
-]]></system-out>
-</testcase>
 <testcase name="r1_12()" classname="R1R4R5Tests" time="0">
 <failure message="R1-12: GPA 1.80, completed 120, total 12 should be accepted ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R1-12: GPA 1.80, completed 120, total 12 should be accepted ==> expected: <false> but was: <true>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
@@ -529,7 +523,7 @@ unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r6_13_seedStuden
 display-name: r6_13_seedStudentWithCPlusCannotRepeatIS1341()
 ]]></system-out>
 </testcase>
-<testcase name="r4_11()" classname="R1R4R5Tests" time="0.001">
+<testcase name="r4_11()" classname="R1R4R5Tests" time="0">
 <failure message="R4-11: touching sections must not clash - REJECTED R4-TIME-CONFLICT: Section IS1341-01 (SUN 10:50-11:40, TUE 10:50-11:40, THU 10:50-11:40) clashes with a section already on your schedule. ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R4-11: touching sections must not clash - REJECTED R4-TIME-CONFLICT: Section IS1341-01 (SUN 10:50-11:40, TUE 10:50-11:40, THU 10:50-11:40) clashes with a section already on your schedule. ==> expected: <true> but was: <false>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -558,7 +552,7 @@ unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r6_10_registryAc
 display-name: r6_10_registryAcceptsDPlus()
 ]]></system-out>
 </testcase>
-<testcase name="e2e_04_aRefusedAttemptKeepsTheSeatCount()" classname="InterfaceTests" time="0.048">
+<testcase name="e2e_04_aRefusedAttemptKeepsTheSeatCount()" classname="InterfaceTests" time="0.049">
 <failure message="E2E-04 (R3.3): IS1476-02 should still show 1 of 30 seats available, but shows 0 of 30 ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: E2E-04 (R3.3): IS1476-02 should still show 1 of 30 seats available, but shows 0 of 30 ==> expected: <true> but was: <false>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -635,7 +629,7 @@ unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r4_08()]
 display-name: r4_08()
 ]]></system-out>
 </testcase>
-<testcase name="e2e_05_dropWorksInATermThatCrossesAYear()" classname="InterfaceTests" time="0.007">
+<testcase name="e2e_05_dropWorksInATermThatCrossesAYear()" classname="InterfaceTests" time="0.01">
 <failure message="E2E-05 (R5.2): 2027-01-02 is inside the drop period - 303 error: Registration failed. ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: E2E-05 (R5.2): 2027-01-02 is inside the drop period - 303 error: Registration failed. ==> expected: <true> but was: <false>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -674,6 +668,23 @@ display-name: r5_16()
 <system-out><![CDATA[
 unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r5_12()]
 display-name: r5_12()
+]]></system-out>
+</testcase>
+<testcase name="dl_01_aRegistrationSurvivesARestartOfTheSystem()" classname="DataLossTests" time="0.001">
+<failure message="DL-01: after a restart Reem's registration in IS1476-01 has been lost ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: DL-01: after a restart Reem's registration in IS1476-01 has been lost ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at DataLossTests.dl_01_aRegistrationSurvivesARestartOfTheSystem(DataLossTests.java:23)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:DataLossTests]/[method:dl_01_aRegistrationSurvivesARestartOfTheSystem()]
+display-name: dl_01_aRegistrationSurvivesARestartOfTheSystem()
 ]]></system-out>
 </testcase>
 <testcase name="r6_06_gradeAMinusIsBlocked()" classname="R2R3R6R7Tests" time="0">
@@ -723,7 +734,7 @@ unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r2_14_registryRe
 display-name: r2_14_registryRefusesWhenSecondPrerequisiteMissing()
 ]]></system-out>
 </testcase>
-<testcase name="sr_03_loaderStoresEveryCourseCodeInUpperCase()" classname="StaticReviewTests" time="0">
+<testcase name="sr_03_loaderStoresEveryCourseCodeInUpperCase()" classname="StaticReviewTests" time="0.001">
 <system-out><![CDATA[
 unique-id: [engine:junit-jupiter]/[class:StaticReviewTests]/[method:sr_03_loaderStoresEveryCourseCodeInUpperCase()]
 display-name: sr_03_loaderStoresEveryCourseCodeInUpperCase()
@@ -747,7 +758,7 @@ unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r2_13_thirdAbsen
 display-name: r2_13_thirdAbsent()
 ]]></system-out>
 </testcase>
-<testcase name="r4_12()" classname="R1R4R5Tests" time="0">
+<testcase name="r4_12()" classname="R1R4R5Tests" time="0.005">
 <failure message="R4-12: a refused attempt must not take a seat in IS1330-01 ==&gt; expected: &lt;10&gt; but was: &lt;11&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R4-12: a refused attempt must not take a seat in IS1330-01 ==> expected: <10> but was: <11>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -764,7 +775,7 @@ unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r4_12()]
 display-name: r4_12()
 ]]></system-out>
 </testcase>
-<testcase name="n1_05_addWindowRefusalSaysWhy()" classname="InterfaceTests" time="0.004">
+<testcase name="n1_05_addWindowRefusalSaysWhy()" classname="InterfaceTests" time="0.011">
 <failure message="N1-05 (R5 add): the message must identify the reason in plain language, but the student sees: &quot;Registration failed.&quot; ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: N1-05 (R5 add): the message must identify the reason in plain language, but the student sees: "Registration failed." ==> expected: <true> but was: <false>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -782,7 +793,7 @@ unique-id: [engine:junit-jupiter]/[class:InterfaceTests]/[method:n1_05_addWindow
 display-name: n1_05_addWindowRefusalSaysWhy()
 ]]></system-out>
 </testcase>
-<testcase name="n1_02_prerequisiteRefusalSaysWhy()" classname="InterfaceTests" time="0.005">
+<testcase name="n1_02_prerequisiteRefusalSaysWhy()" classname="InterfaceTests" time="0.003">
 <failure message="N1-02 (R2): the message must identify the reason in plain language, but the student sees: &quot;Registration failed.&quot; ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: N1-02 (R2): the message must identify the reason in plain language, but the student sees: "Registration failed." ==> expected: <true> but was: <false>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -800,7 +811,7 @@ unique-id: [engine:junit-jupiter]/[class:InterfaceTests]/[method:n1_02_prerequis
 display-name: n1_02_prerequisiteRefusalSaysWhy()
 ]]></system-out>
 </testcase>
-<testcase name="e2e_02_exactCreditLimitIsAcceptedThroughTheInterface()" classname="InterfaceTests" time="0.025">
+<testcase name="e2e_02_exactCreditLimitIsAcceptedThroughTheInterface()" classname="InterfaceTests" time="0.028">
 <failure message="E2E-02 (R1.1): 18 hours is not more than 18 and should be accepted - 303 error: Registration failed. ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: E2E-02 (R1.1): 18 hours is not more than 18 and should be accepted - 303 error: Registration failed. ==> expected: <true> but was: <false>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -817,7 +828,7 @@ unique-id: [engine:junit-jupiter]/[class:InterfaceTests]/[method:e2e_02_exactCre
 display-name: e2e_02_exactCreditLimitIsAcceptedThroughTheInterface()
 ]]></system-out>
 </testcase>
-<testcase name="qr4_01_hundredAttemptsAnswerWithinTwoSeconds()" classname="InterfaceTests" time="0.093">
+<testcase name="qr4_01_hundredAttemptsAnswerWithinTwoSeconds()" classname="InterfaceTests" time="0.13">
 <system-out><![CDATA[
 unique-id: [engine:junit-jupiter]/[class:InterfaceTests]/[method:qr4_01_hundredAttemptsAnswerWithinTwoSeconds()]
 display-name: qr4_01_hundredAttemptsAnswerWithinTwoSeconds()
@@ -965,7 +976,7 @@ unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r2_16_seedStuden
 display-name: r2_16_seedStudentMissingSecondPrerequisiteIS1220()
 ]]></system-out>
 </testcase>
-<testcase name="qr3_02_seatCountsMatchTheSchedulesAfterFiftyAttempts()" classname="InterfaceTests" time="0.062">
+<testcase name="qr3_02_seatCountsMatchTheSchedulesAfterFiftyAttempts()" classname="InterfaceTests" time="0.091">
 <failure message="QR3-02: seat count differs from the schedules in 2 section(s): [IS1476-02 (expected 29, found 30), IS1474-01 (expected 18, found 20)] ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: QR3-02: seat count differs from the schedules in 2 section(s): [IS1476-02 (expected 29, found 30), IS1474-01 (expected 18, found 20)] ==> expected: <true> but was: <false>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -982,7 +993,7 @@ unique-id: [engine:junit-jupiter]/[class:InterfaceTests]/[method:qr3_02_seatCoun
 display-name: qr3_02_seatCountsMatchTheSchedulesAfterFiftyAttempts()
 ]]></system-out>
 </testcase>
-<testcase name="r3_08_lastSeatThroughTheInterface()" classname="R2R3R6R7Tests" time="0.456">
+<testcase name="r3_08_lastSeatThroughTheInterface()" classname="R2R3R6R7Tests" time="0.933">
 <system-out><![CDATA[
 unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r3_08_lastSeatThroughTheInterface()]
 display-name: r3_08_lastSeatThroughTheInterface()
@@ -1006,13 +1017,13 @@ unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r5_19()]
 display-name: r5_19()
 ]]></system-out>
 </testcase>
-<testcase name="qr3_01_fiftyAttemptsEndWithoutAServerError()" classname="InterfaceTests" time="0.069">
+<testcase name="qr3_01_fiftyAttemptsEndWithoutAServerError()" classname="InterfaceTests" time="0.152">
 <system-out><![CDATA[
 unique-id: [engine:junit-jupiter]/[class:InterfaceTests]/[method:qr3_01_fiftyAttemptsEndWithoutAServerError()]
 display-name: qr3_01_fiftyAttemptsEndWithoutAServerError()
 ]]></system-out>
 </testcase>
-<testcase name="r5_15()" classname="R1R4R5Tests" time="0">
+<testcase name="r5_15()" classname="R1R4R5Tests" time="0.001">
 <failure message="R5-15: cross-year term, drop on 2027-04-15 should be accepted - REJECTED R5-DROP-WINDOW: The drop period for Cross-year test term closed on 2027-04-15. ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R5-15: cross-year term, drop on 2027-04-15 should be accepted - REJECTED R5-DROP-WINDOW: The drop period for Cross-year test term closed on 2027-04-15. ==> expected: <true> but was: <false>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -1098,7 +1109,7 @@ unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r4_13()]
 display-name: r4_13()
 ]]></system-out>
 </testcase>
-<testcase name="r1_10()" classname="R1R4R5Tests" time="0">
+<testcase name="r1_10()" classname="R1R4R5Tests" time="0.001">
 <failure message="R1-10: GPA 3.00, completed 113, total 21 should be accepted ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R1-10: GPA 3.00, completed 113, total 21 should be accepted ==> expected: <false> but was: <true>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -1191,7 +1202,7 @@ unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r1_06()]
 display-name: r1_06()
 ]]></system-out>
 </testcase>
-<testcase name="r7_01_sameSectionTwice()" classname="R2R3R6R7Tests" time="0.006">
+<testcase name="r7_01_sameSectionTwice()" classname="R2R3R6R7Tests" time="0.01">
 <system-out><![CDATA[
 unique-id: [engine:junit-jupiter]/[class:R2R3R6R7Tests]/[method:r7_01_sameSectionTwice()]
 display-name: r7_01_sameSectionTwice()
@@ -1203,7 +1214,7 @@ unique-id: [engine:junit-jupiter]/[class:R1R4R5Tests]/[method:r4_02()]
 display-name: r4_02()
 ]]></system-out>
 </testcase>
-<testcase name="e2e_01_registerAndDropThroughTheInterface()" classname="InterfaceTests" time="0.093">
+<testcase name="e2e_01_registerAndDropThroughTheInterface()" classname="InterfaceTests" time="0.094">
 <system-out><![CDATA[
 unique-id: [engine:junit-jupiter]/[class:InterfaceTests]/[method:e2e_01_registerAndDropThroughTheInterface()]
 display-name: e2e_01_registerAndDropThroughTheInterface()
