@@ -1,0 +1,48 @@
+IS 1476 — Project: Client Answers to Team Questions 
+
+Dear all
+Four teams have now sent questions about the specification, and many of the questions are the same. This note answers all of them together.
+These answers apply to every team. An answer given to one team is a ruling for all teams. Treat this note as part of the specification. Copy every answer that affects you into your ambiguity log (D2), beside the question it answers.
+1. Credit-hour load (R1)
+1.1 A student who is on academic warning and graduating may take 12 credit hours. R1.2 wins over R1.3. The warning limit exists to protect a struggling student, and 21 hours would defeat it.
+1.2 A student is graduating when 21 or fewer credit hours remain out of the 134 in R1.4. Do not check whether those courses are offered, whether their prerequisites are met, or whether they fit a timetable. This release has no study-plan check.
+1.3 "Graduating student" in R1.3 and "student in the final term of study" in Section 5 mean the same thing.
+1.4 The hours of a repeated course count towards the term limit. R1 limits the hours registered in the term, and a repeat is registered in the term.
+1.5 Every student record in the data file carries a GPA, so a student with no GPA does not arise. If you still handle it: a missing GPA is not a GPA below 2.00, so R1.2 does not apply and the limit is 18.
+2. Prerequisites (R2)
+2.1 A prerequisite is satisfied by D or better. Anything below D is not a pass.
+2.2 The grade scale is the set of grades in the data file: A, A-, B+, B, C+, C, D, in that order. There is no C-, no D-, no DN and no F.
+2.3 A student who passed a course with D and is repeating it now still satisfies that prerequisite for other courses. The D stays on the record. A repeat raises a grade; it does not cancel the pass.
+3. Section capacity (R3)
+3.1 "Immediately" in R3.3 means the seat is free for the next registration attempt. There is no waiting step and no time figure to measure. Test it by dropping a seat, then attempting to register into that section.
+4. Registration windows (R5)
+4.1 A deadline is a date, not a time. The whole deadline day is inside the window. In term.txt the deadline is stored as a date only, together with a TODAY field, so the comparison is by day.
+5. Repeating a course (R6)
+5.1 "C or better" in R6.1 means C and above. Any passing grade below C may be repeated.
+5.2 A student who failed a course may register in it again. R6.1 blocks only a course the student passed with C or better.
+6. Order of the rules (Section 5)
+6.1 The rules are applied in order from R1 to R7. The first rule that rejects ends the attempt. Only one message is shown.
+6.2 This means a student who adds after the add deadline may see a credit-hour or prerequisite message instead of a closed-registration message. That is correct under the specification. Do not change the order.
+6.3 It is also a real weakness: the message is true, but it does not help the student. Record it in your ambiguity log (D2) and raise it in your usability report (D6) as a message that is correct but not actionable under N1. Teams that do this will be credited for it.
+7. Non-functional requirements
+7.1 N1: the message must be in plain language, not a rule code. "R1.2" is not acceptable. "You are on academic warning and may not take more than 12 credit hours" is. Write your assertions on the meaning of the message, not on an exact string.
+7.2 N2: the two seconds are measured from the moment the attempt is submitted to the moment the result is shown. One user, ordinary conditions. The specification sets no requirement for many users at once, and N3 says the system works offline on one machine. Do not test under load. Say in your report how you measured.
+8. Waiting lists
+8.1 The priority band is 3.00 and above. Waiting lists are out of scope for this release, so you do not need to test them.
+9. What the test data does and does not contain
+Three cases that teams keep asking about have no data to test:
+•	No student is both on academic warning and graduating.
+•	There is no grade F.
+•	There is no grade D+, even though R6.2 names it.
+If you want to test these, add your own test data and say clearly in your report that you added it.
+10. Issues the specification does not cover
+Use this test:
+•	A requirement states what should happen, and the system does something else → defect log (D5).
+•	The specification says nothing → ambiguity log (D2), with the assumption you used, and mention it in your quality report (D7).
+Two notes. A crash or lost data always goes in D5, even with no stated requirement, because a system that stops running meets no requirement at all. Security is out of scope: N3 says the system works offline on one machine, and no requirement covers it.
+11. Submission
+One archive for each team, named IS1476_Project_Team<number>, containing all nine deliverables D1 to D9 and a copy of your repository. This is Section 8 of the project brief. The quality report D7 is one deliverable out of nine, not the whole submission. The deliverables are separate files inside the archive, not one merged file.
+ 
+Regards,
+
+
