@@ -15,7 +15,6 @@ and every failure traces to one of 10 defects (2 critical, 5 major, 1 moderate, 
 | Abdullah Ali Alrshoud | 445011701 | Defect management | D5 |
 | Abdullah Mohammed Alsadoun | 445011585 | Usability | D6 |
 | Faris Khalid Alsaif | 446003583 | Reporting | D7 |
-| All members | | | D8, D9 |
 
 ## Deliverables
 
