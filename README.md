@@ -1,4 +1,4 @@
-# IS 1476 Group Project - Team 2 (Section 173)
+# Software Quality & Experience Group Project - Team 2
 
 Quality engagement on the **Al-Manara Student Registration System**: quality requirements, test design,
 automated tests, defect reports, a usability evaluation, and a quality report.
