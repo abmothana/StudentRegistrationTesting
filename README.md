@@ -8,13 +8,13 @@ and every failure traces to one of 10 defects (2 critical, 5 major, 1 moderate, 
 
 ## Team
 
-| Member | Student ID | Role | Component |
-|---|---|---|---|
-| Abdulrahman Mohammed Mothana | 444010462 | Test lead | D1, D2 |
-| Abdullrhman Hassan Almujadeb | 444010449 | Automation | D3, D4 |
-| Abdullah Ali Alrshoud | 445011701 | Defect management | D5 |
-| Abdullah Mohammed Alsadoun | 445011585 | Usability | D6 |
-| Faris Khalid Alsaif | 446003583 | Reporting | D7 |
+| Member | Role | Component |
+|---|---|---|
+| Abdulrahman Mohammed Mothana | Test lead | D1, D2 |
+| Abdullrhman Hassan Almujadeb | Automation | D3, D4 |
+| Abdullah Ali Alrshoud | Defect management | D5 |
+| Abdullah Mohammed Alsadoun | Usability | D6 |
+| Faris Khalid Alsaif | Reporting | D7 |
 
 ## Deliverables
 
